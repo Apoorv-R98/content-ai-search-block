@@ -1,3 +1,7 @@
 {
-  "extends": ["stylelint-config-standard"]
+  "extends": ["stylelint-config-standard"],
+  "overrides": [{
+    "files": ["blocks/content-ai-search/content-ai-search.css", "blocks/content-ai-search/layouts/default/layout.css", "blocks/content-ai-search/themes/default/theme.css"],
+    "rules": {"selector-class-pattern": "^(?:[a-z][a-z0-9]*(?:-[a-z0-9]+)*|cmp-content-ai-search(?:__[a-z0-9]+(?:-[a-z0-9]+)*)?(?:--[a-z0-9]+(?:-[a-z0-9]+)*)?)$"}
+  }]
 }

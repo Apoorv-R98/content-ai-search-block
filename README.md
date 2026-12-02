@@ -35,6 +35,29 @@ Authored as a two-column table in the block. All keys are optional.
 | `gen-search-error-retry-visible` | `true` | Set to `false` to hide "Try again" on AI Mode errors |
 | `disclaimer-text` | none | Text shown under the generated answer |
 | `id` | generated | Element id for the block |
+| `layout` | `default` | Overall UI structure: `default` (tabs) or `answer-first` (stacked) |
+| `theme` | `default` | Visual treatment: `default` (site-aware) or `clean` (neutral) |
+
+`results-layout` remains the independent cards/list choice. Both layouts support both themes.
+Unknown or unavailable designs fall back safely to the default design. The existing no-`base-url`
+mock-data behavior is preserved; live-service failures never switch to mock data.
+
+## Reusable designs and contributor playground
+
+See [the contribution guide](docs/content-ai-design-contributions.md) for authoring examples,
+the layout/theme contract, compatibility metadata, safe rendering, lifecycle cleanup, and tests.
+Each layout and theme lives in its own folder under `blocks/content-ai-search/layouts/` or `themes/`.
+
+```sh
+npm ci
+npx playwright install chromium
+npm run lint
+npm run test:browser
+```
+
+For a credential-free, synthetic-data playground, run `node test/server.mjs` and open
+http://127.0.0.1:4173/tools/content-ai-playground/ . Stop that server before running browser tests.
+The playground is local-only and excluded from EDS publication; it is not the legacy mock fallback.
 
 The Content AI API key is never in the browser: the block calls a small proxy at `base-url`, which adds the credentials server-side.
 

@@ -1,0 +1,15 @@
+.content-ai-search[data-cai-theme='clean'] {
+  --cai-font-family: system-ui, sans-serif;
+  --cai-font-size: 1rem;
+  --cai-text: #17253a;
+  --cai-muted: #475569;
+  --cai-background: #f8fafc;
+  --cai-surface: #fff;
+  --cai-accent: #1d4ed8;
+  --cai-border: #cbd5e1;
+  --cai-radius: 12px;
+  --cai-space: 1rem;
+  --cai-focus-color: #1d4ed8;
+  --cai-input-border: #64748b;
+  --cai-error: #a61b1b;
+}

@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Content AI design playground</title>
+  <link rel="stylesheet" href="./playground.css">
+  <script type="module" src="./playground.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Content AI design playground</h1>
+    <p>Local synthetic data only. Choose a design and scenario, then try search, clear, pagination, and retry. Resize the browser to inspect responsive layouts.</p>
+    <div class="controls">
+      <div><label for="layout">Layout</label><select id="layout"></select></div>
+      <div><label for="theme">Theme</label><select id="theme"></select></div>
+      <div><label for="results-layout">Results layout</label><select id="results-layout"><option value="card">Cards</option><option value="list">List</option></select></div>
+      <div><label for="scenario">Scenario</label><select id="scenario"></select></div>
+    </div>
+    <p id="status" role="status">Preparing playground…</p>
+  </header>
+  <main></main>
+</body>
+</html>

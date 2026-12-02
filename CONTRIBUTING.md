@@ -23,6 +23,11 @@ For other contributors, a maintainer of the project has to approve the pull requ
 
 # How to Contribute
 
+For reusable Content AI layouts and themes, follow the
+[design contribution guide](docs/content-ai-design-contributions.md). Add each layout or theme
+in its own subfolder, register it, include synthetic preview assets, and run both lint and browser tests.
+Do not duplicate search/AI logic in a UI contribution or introduce production dependencies/build steps.
+
 1. Fork the repository
 2. Make some changes on a branch on your fork
 3. Create a pull request from your branch
@@ -70,4 +75,3 @@ One of the maintainers will look at the pull request within one week. Feedback o
 
 The project's committers will release to the [Adobe organization on npmjs.org](https://www.npmjs.com/org/adobe).
 Please contact the [Adobe Open Source Advisory Board](https://git.corp.adobe.com/OpenSourceAdvisoryBoard/discuss/issues) to get access to the npmjs organization.
-

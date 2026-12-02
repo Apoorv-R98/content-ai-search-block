@@ -1,0 +1,27 @@
+body {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px;
+  color: #17253a;
+  background: #fff;
+  font: 16px/1.5 system-ui, sans-serif;
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.controls > div { display: grid; }
+
+.controls select {
+  min-height: 44px;
+  padding: 8px;
+  font: inherit;
+}
+
+main {
+  display: grid;
+  gap: 48px;
+}
