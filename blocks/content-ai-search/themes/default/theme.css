@@ -1,0 +1,15 @@
+.content-ai-search[data-cai-theme='default'] {
+  --cai-font-family: var(--body-font-family, sans-serif);
+  --cai-font-size: var(--body-font-size-m, 1rem);
+  --cai-text: var(--text-color, #222);
+  --cai-muted: #666;
+  --cai-background: var(--background-color, #f4f2ef);
+  --cai-surface: #fff;
+  --cai-accent: var(--link-color, #5b2be0);
+  --cai-border: #e2e0dc;
+  --cai-radius: 10px;
+  --cai-space: 1em;
+  --cai-focus-color: var(--link-color, #1473e6);
+  --cai-input-border: var(--dark-color, #ccc);
+  --cai-error: #a33532;
+}

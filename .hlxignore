@@ -7,3 +7,7 @@ package-lock.json
 test/*
 docs/*
 sync-block-collection.sh
+playwright.config.mjs
+test-results/*
+playwright-report/*
+tools/content-ai-playground/*
